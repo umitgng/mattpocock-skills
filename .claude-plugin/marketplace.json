@@ -1,10 +1,9 @@
 {
-  "name": "mattpocock",
+  "name": "umitgng-mattpocock",
   "owner": {
-    "name": "Matt Pocock",
-    "url": "https://www.aihero.dev"
+    "name": "umitgng"
   },
-  "description": "Matt Pocock's skills for real engineering, as an installable Claude Code plugin.",
+  "description": "umitgng fork of Matt Pocock skills, trimmed to sit alongside Superpowers.",
   "plugins": [
     {
       "name": "mattpocock-skills",
